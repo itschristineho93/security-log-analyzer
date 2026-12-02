@@ -1,4 +1,7 @@
-# Feature branch: log analysis improvements 
+# Feature branch: log analysis improvements
+
+threshold = 10
+
 log_file = "sample_logs/auth.log"
 
 def analyze_log(file_path):
