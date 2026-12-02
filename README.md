@@ -1,0 +1,1 @@
+This project analyzes security logs for suspicious activity.
